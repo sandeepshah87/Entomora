@@ -4,7 +4,7 @@ A visually elegant insect specimen showcase website designed to present insect s
 
 ## 📸 Preview
 
-The website features a specimen displayed in a glass dome alongside detailed scientific classification and specimen information.
+![Entomora Landing Page Preview](Entomora_Landing_Page.png)
 
 ## ✨ Features
 
