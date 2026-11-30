@@ -1,0 +1,303 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+}
+
+main{
+    height: 100%;
+    width: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#section{
+    height: 100%;
+    width: 100%;
+    display: flex;
+}
+
+.left{
+    height: 100%;
+    width: 50%;
+    padding: 5px;
+}
+
+.top{
+    height: 15%;
+    width: 80%;
+    display: flex;
+    padding-left: 10px;
+    padding-top: 15px;
+    padding-right: 50px;
+    justify-content: space-around;
+}
+
+.top h1{
+    color: #102f27;
+}
+
+.top .button{
+    height: 40px;
+    width: 220px;
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    border-radius: 20px;
+    opacity: 0.7;
+    border: 2px solid none;
+    background-color: #efefef; 
+}
+
+.button i{
+    font-size: 15px;
+}
+
+.button h3{
+    font-size: 15px;
+    opacity: 0.7;
+    padding: 10px;
+}
+
+.center-left{
+    display: flex;
+    width: 75%;
+    height: 85%;
+    justify-content: center;
+    align-items: center;
+}
+
+.classification{
+    transform: rotate(-90deg);
+    font-family: Georgia, serif;
+    font-weight: 500;
+    font-size: 45px;
+    font-style: italic;
+    color: #092c23;
+}
+
+.center-main{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 30%;
+}
+
+.sub{
+    border-bottom: 1px solid #dedede;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.sub h1{
+    font-size: 19px;
+    font-weight: 600;
+    color: #222;
+}   
+
+.sub h3{
+    font-size: 14px;
+    font-weight: 500;
+    color: #333;
+}
+
+.sub::before{
+    height: 7px;
+    width: 7px;
+    content: "";
+    background-color: #ba3b2f;
+    border-radius: 50%;
+    position: relative;
+    left: -18px;
+    top: 21px;
+}
+
+
+
+
+
+
+
+
+.right{
+    height: 100%;
+    width: 50%;
+    background-color: #ba3b2f;
+    color: #ffffff;
+}
+
+.rtop{
+    height: 15%;
+    width: 100%;
+}
+
+.links{
+    display: flex;
+    padding-left: 10px;
+    padding-top: 25px;
+    padding-right: 10px;
+    justify-content: space-around;
+}
+
+.links a{
+    text-decoration: none;
+    color: #fed8d2;
+}
+
+.right-center{
+    padding-top: 90px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    gap: 20px;
+    padding-left: 250px;
+}
+
+.right-center h1{
+    font-family: Georgia, serif;
+    font-weight: 600;
+    font-size: 36px;
+}
+
+.rcenter-main{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.bug{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-right: 1px solid #dedede;
+}
+
+.bug i{
+    font-size: 80px;
+    font-weight: 100;
+    opacity: .8;
+    padding-right: 15px;
+}
+
+.bug h3{
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.rcenter-details{
+    padding-left: 25px;
+    display: flex;
+    flex-direction: column;
+}
+
+.rsub-details{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 10px;
+}
+
+.rsub-details i{
+    font-size: 25px;
+    opacity: 0.7;
+}
+
+.rsub-details h3{
+    font-size: 15px;
+    font-weight: 400;
+}
+
+.rbottom{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.rbottom h1{
+    font-size: 29px;
+    opacity: .9;
+}
+
+.options {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.options label {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.options input {
+    display: none;
+}
+
+.options span {
+    height: 22px;
+    width: 40px;
+    border-radius: 20px;
+    background-color: #ddd;
+    position: relative;
+}
+
+.options span::before {
+    content: "";
+    height: 16px;
+    width: 16px;
+    background-color: #ffffff;
+    border-radius: 50%;
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    transition: 0.3s;
+}
+
+.options input:checked + span {
+    background-color: #e8c79c;
+}
+
+.options input:checked + span::before {
+    left: 21px;
+}
+
+.rbutton{
+    height: 40px;
+    width: 210px;
+    border-radius: 10px;
+    background-color: #e8c79c;
+    border: none;
+    cursor: pointer;
+    color: #222;
+}
+
+.rbutton:hover {
+    background-color: #f1d8b5;
+}
+
+.imgDiv{
+    position: absolute;
+    transform: translate(-50%, -50%);
+    left: 50%;
+    top: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 80px;
+}
+
+.imgDiv img{
+    height: 85%;
+    width: 85%;
+}
